@@ -192,6 +192,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/atlassian/0052CC" height="14"/> [Atlassian](https://github.com/sooperset/mcp-atlassian) - Comprehensive integration with Atlassian suite including Confluence for documentation management and Jira for issue tracking.
 - <img src="https://carbonvoice.app/favicon.ico" height="14"/> [Carbon Voice](https://github.com/PhononX/cv-mcp-server)<sup><sup>⭐</sup></sup> - MCP Server that connects AI Agents to [Carbon Voice](https://getcarbon.app). Create, manage, and interact with voice messages, conversations, direct messages, folders, voice memos, AI actions and more in [Carbon Voice](https://getcarbon.app).
 - <img src="https://m2tg1pnwn0.ufs.sh/f/GMqNN8nd9I8l9tUbmif1CnFX8Baqr7mHeicYu0AULDyNVWJE" height="14"/> [ntfy](https://github.com/gitmotion/ntfy-me-mcp) - An ntfy MCP server for sending/fetching ntfy notifications to your self-hosted ntfy.sh server from AI Agents 📤 (supports secure token auth & more - use with npx or docker!)
+- <img src="https://proton.me/favicon.ico" height="14"/> [Proton Mail Bridge Client](https://github.com/googlarz/proton-mail-bridge-client) - Local-first Proton Mail MCP and CLI through Proton Bridge. Search, read, draft, send, sync mail from Claude Desktop or terminal. Privacy-first, no cloud intermediary.
+- <img src="https://signal.org/favicon.ico" height="14"/> [Signal MCP](https://github.com/googlarz/signal-mcp) - Full Signal messenger integration: send/receive messages, manage groups, handle attachments via the signal-cli REST API.
 
 <br />
 
@@ -468,6 +470,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Tools that integrate with Internet of Things connectivity.
 
 - <img src="https://avatars.githubusercontent.com/u/66228869?s=200&v=4" height="14"/> [Coreflux MQTT](https://github.com/CorefluxCommunity/CorefluxMCPServer) - MCP server for the Coreflux MQTT broker, enabling AI agents to transfom the broker into a automation hub and interact with IoT devices and messaging systems through the MQTT protocol. 
+- <img src="https://www.suunto.com/favicon.ico" height="14"/> [Suunto MCP](https://github.com/googlarz/suunto-mcp) - Official Suunto API integration: live workouts, HRV, sleep scores, and GPX export directly in Claude. Works standalone or paired with Health Skill.
 
 <br />
 
@@ -485,6 +488,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 - <img src="https://www.mercadolibre.com.ar/favicon.ico" height="14" alt="MercadoLibre Logo" /> [Mercado Libre](https://mcp.mercadolibre.com/) - Mercado Libre's official MCP server, offering tools to interact with our marketplace, simplifying tasks and product integration.
 - <img src="https://shopsavvy.com/favicon.ico" height="14" alt="ShopSavvy Logo" /> **[ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server)**<sup><sup>⭐</sup></sup> - Complete product and pricing data solution for AI assistants. Search for products by barcode/ASIN/URL, access detailed product metadata, access comprehensive pricing data from thousands of retailers, view and track price history, and more. Published as `@shopsavvy/mcp-server`.
+- <img src="https://www.vinted.com/favicon.ico" height="14"/> [Vinted MCP CLI](https://github.com/googlarz/vinted-mcp-cli) - Scrape Vinted listings by search URL and surface results in Claude for deal hunting, price research, and wardrobe planning.
 
 <br />
 
